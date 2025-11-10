@@ -1,0 +1,21 @@
+# ===== Dependências principais =====
+feedparser
+beautifulsoup4
+lxml
+
+# ===== Processamento de linguagem natural =====
+nltk
+scikit-learn
+
+# ===== Envio de e-mail =====
+yagmail
+
+# ===== Agendamento e automação =====
+apscheduler
+
+# ===== Utilitários =====
+python-dotenv
+
+# ===== Desenvolvimento (opcional) =====
+flake8
+pytest
